@@ -1,0 +1,162 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0px;
+    background: #edf1f6;
+    color: #25233d;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #37337e;
+}
+
+img { 
+    padding-top: 100px;
+    width: 100px;
+}
+
+h1 {
+    background-color: #37337e;
+    text-align: center;
+    color: #ffffff;
+}
+
+h2 {
+    background-color: #37337e;
+    color: #ffffff;
+    text-align: center;
+    font-size: 16px;
+}
+
+nav {
+    font-size: larger;
+    background-color: #37337e;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+nav > a {
+    font-weight: bolder;
+    text-decoration: none;
+    margin: 10px;
+}
+
+a {
+    color: #ffffff;
+}
+
+main {
+    background-color: #deddec;
+}
+
+section {
+    background-color: #37337e;
+}
+.system-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.system-card {
+  position: relative;
+  display: flex;
+  min-height: 245px;
+  flex-direction: column;
+  padding: 19px 20px 17px;
+  border: 1px solid #deddec;
+  border-radius: 6px;
+  background: #fff;
+  color: #25233d;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(48, 74, 63, .05);
+  transition: .2s ease;
+}
+
+.system-card::before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  border-radius: 6px 0 0 6px;
+  background: #37337e;
+  content: "";
+}
+
+.system-card:hover {
+  border-color: #aaa6dc;
+  box-shadow: 0 12px 32px rgba(55, 51, 126, .16);
+  transform: translateY(-3px);
+}
+
+.card-topline {
+  display: flex;
+  justify-content: space-between;
+  color: #6d6a7f;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: .12em;
+}
+
+.card-arrow {
+  color: #37337e;
+  font-size: 18px;
+}
+
+.system-icon {
+  display: grid;
+  place-items: center;
+  width: 51px;
+  height: 51px;
+  margin: 23px 0 15px;
+  border: 1px solid #c9c5ed;
+  border-radius: 14px 4px 14px 4px;
+  background: #eeecfa;
+  color: #37337e;
+  font-size: 26px;
+}
+
+.system-card h3 {
+  margin: 0 0 7px;
+  color: #393568;
+  font-size: 20px;
+}
+
+.system-card p {
+  min-height: 43px;
+  margin: 0 0 15px;
+  color: #6d6a7f;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.card-link {
+  margin-top: auto;
+  color: #2d2968;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+@media (max-width: 800px) {
+  body {
+    padding: 20px;
+  }
+
+  .system-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .system-card {
+    min-height: 200px;
+  }
+}
