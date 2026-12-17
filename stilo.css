@@ -169,15 +169,33 @@ section {
 }
 
 @media (max-width: 800px) {
-  body {
-    padding: 20px;
-  }
+    body {
+        padding: 20px;
+    }
 
-  .system-grid {
-    grid-template-columns: 1fr;
-  }
+    .header-brand {
+        flex-direction: column;
+        text-align: center;
+    }
 
-  .system-card {
-    min-height: 200px;
-  }
+    .header-text {
+        text-align: center;
+    }
+
+    .header-text h1 {
+        font-size: 26px;
+    }
+
+    .header-text h2 {
+        font-size: 14px;
+    }
+
+    .system-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .system-card {
+        min-height: 200px;
+    }
 }
+ 
